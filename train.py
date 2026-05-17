@@ -34,7 +34,7 @@ def main():
     env = MecanumEnv(cfg=cfg, render_mode="rgb_array" if not args.headless else None)
     vec_env = Sb3VecEnvWrapper(env)
     
-    logs_dir = r"c:\Projects\mecanum\rl_training_sb3\logs"
+    logs_dir = os.path.join(os.path.dirname(__file__), "logs")
     print(f"\n[Train SB3] Logs -> {logs_dir}")
     os.makedirs(logs_dir, exist_ok=True)
     
