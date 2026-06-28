@@ -29,6 +29,9 @@ def main():
     cfg = MecanumEnvCfg()
     cfg.scene.num_envs = args.num_envs
     cfg.episode_length_s = 60.0 # longer episodes for viewing
+    cfg.curriculum_level = 3    # Hard evaluation on Mixed obstacles
+    cfg.scene.env_spacing = 15.0
+    print("[Play SB3] Evaluation mode: Setting curriculum_level = 3 (Mixed Obstacles)")
     
     env = MecanumEnv(cfg=cfg, render_mode=None)
     vec_env = Sb3VecEnvWrapper(env)

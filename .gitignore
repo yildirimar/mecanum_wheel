@@ -7,3 +7,6 @@ logs/
 
 # EXCEPT the final trained brains so others can play them!
 !logs/mecanum_sb3_final.zip
+
+# Scratch/debug files
+scratch/
